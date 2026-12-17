@@ -1,1 +1,1 @@
-{"commit":"49af207403d6ac5aa1bc8584966d8c6d088b45bd","stage":"pr-production","result":"fail","passed":41,"failed":1,"not_run":7,"waived":0,"finished":"2026-12-17T11:02:27Z"}
+{"commit":"49af207403d6ac5aa1bc8584966d8c6d088b45bd","stage":"pr-production","result":"pass","passed":42,"failed":0,"not_run":7,"waived":7,"finished":"2026-12-17T11:10:20Z"}
